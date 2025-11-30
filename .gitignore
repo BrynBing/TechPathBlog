@@ -1,0 +1,6 @@
+/.env
+/venv
+/media/avatars/
+/media/user_uploads/
+/media/post_covers/
+db.sqlite3
