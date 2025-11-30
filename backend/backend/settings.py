@@ -110,6 +110,7 @@ MIDDLEWARE = [
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "http://52.71.81.244",
 ]
 
 from corsheaders.defaults import default_headers
@@ -121,8 +122,7 @@ CORS_ALLOW_CREDENTIALS = True
 
 
 
-ALLOWED_HOSTS = ["*"] # Allow access to all hosts (for development environments only, for production environments please specify a specific domain name)
-
+ALLOWED_HOSTS = ['52-71-81-244.sslip.io', '52.71.81.244', '127.0.0.1', 'localhost']
 ROOT_URLCONF = 'backend.urls'
 
 
